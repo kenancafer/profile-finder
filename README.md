@@ -2,6 +2,8 @@
 
 Kullanıcı adı yazıldığında GitHub API'sinden profil bilgilerini getiren React uygulaması.
 
+**Canlı demo:** [kenancafer.github.io/profile-finder](https://kenancafer.github.io/profile-finder/)
+
 ## Özellikler
 
 - Kullanıcı adına göre arama

@@ -1,50 +1,28 @@
-# React + TypeScript + Vite
+# GitHub Profil Bulucu
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Kullanıcı adı yazıldığında GitHub API'sinden profil bilgilerini getiren React uygulaması.
 
-Currently, two official plugins are available:
+## Özellikler
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Kullanıcı adına göre arama
+- Profil fotoğrafı, katılma tarihi, takipçi ve depo sayısı
+- Yüklenme ve hata durumlarının gösterilmesi
 
-## Expanding the ESLint configuration
+## Teknolojiler
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+React 18, TypeScript, Material UI, Vite
 
-- Configure the top-level `parserOptions` property like this:
+## Kurulum
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+```bash
+git clone https://github.com/kenancafer/profile-finder.git
+cd profile-finder
+npm install
+npm run dev
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
+GitHub API'si oturum açmadan yapılan istekleri saatlik olarak sınırlar. Sınır dolunca arama bir süre çalışmaz.
 
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
+## İletişim
 
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
-```
+Kenan Cafer · [kenancafer.com](https://kenancafer.com)
